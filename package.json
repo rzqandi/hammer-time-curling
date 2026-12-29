@@ -1,0 +1,3 @@
+{"name":"hammer-time-curling","version":"1.0.0","private":true,
+ "description":"Playable browser curling vs AI: drag-throw, curl spin, sweeping, house scoring, 4 ends.",
+ "scripts":{"start":"node serve.js","test":"node test/physics.test.js"}}
