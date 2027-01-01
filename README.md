@@ -26,9 +26,13 @@ https://make.fun/bounty/best-curling-game-20261228-2125
 ## Run it
 
 ```sh
-node serve.js        # then open http://localhost:8080
-# or just open index.html in a browser
+node serve.ts        # then open http://localhost:8080
+# or just open game/index.html in a browser
 npm test             # physics unit tests
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # build the Make.fun dossier
 ```
 
-Static files only (`index.html` + `physics.js`), no build step, no dependencies.
+Static files only (`game/index.html` + `game/physics.js`), no build step, no
+dependencies, no network requests. `main.ts` + `vendor/makefun-game.ts` (the
+kit library, unmodified) package `game/` and `screenshots/` for the bounty.
+MIT licensed — see `LICENSE`.

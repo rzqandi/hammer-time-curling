@@ -1,5 +1,5 @@
 const assert = require('assert');
-const P = require('../physics.js');
+const P = require('../game/physics.js');
 // launch moves up-sheet
 let s = P.makeStone(210, 820, 'red'); P.launch(s, 0, 0.6, 0);
 assert(s.vy < 0 && s.moving, 'launch');

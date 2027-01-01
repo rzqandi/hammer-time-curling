@@ -1,6 +1,6 @@
 # Strategy / design notes
 
-- Physics is a shared module (`physics.js`) used by both the browser game and
+- Physics is a shared module (`game/physics.js`) used by both the browser game and
   Node unit tests, so scoring/collision/curl behaviour is verified headlessly.
 - Curl model: lateral acceleration proportional to spin, increasing as the
   stone slows — the signature late bend of a real curling delivery.
